@@ -23,7 +23,7 @@ The following variables can be used in a custom template:
 |{{colorname_rgba_stripped}} |rgba with just the bits |
 |{{alpha}} | alpha value of the background |  
 
-See [[Sample Usage| sample-usage]] below
+See [Sample Usage](https://github.com/piratecaveman/colstract-rust/wiki/Custom-Templates#sample-usage) below
 
 ```handlebars
 {{colorname}}
