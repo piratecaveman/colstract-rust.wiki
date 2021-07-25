@@ -1,4 +1,8 @@
-# Welcome to the Colstract wiki!
+# Welcome
+
+## Installation
+See sidebar
+
 
 ## Usage
 `colstract [options]`  
