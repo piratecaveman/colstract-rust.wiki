@@ -1,7 +1,7 @@
 # Welcome
 
 ## Installation
-See sidebar
+See [Installation](https://github.com/piratecaveman/colstract-rust/wiki/Installation)
 
 
 ## Usage
